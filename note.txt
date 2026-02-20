@@ -1,0 +1,6 @@
+fix plans
+server side validation
+1. index - contact forms
+2. login form
+3. register form
+4. forgot password

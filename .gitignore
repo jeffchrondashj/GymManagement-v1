@@ -1,0 +1,22 @@
+# Custom project directories
+uploads/
+assets/
+database/
+include/
+
+# Sensitive files
+db.php
+
+# Logs
+*.log
+
+# Environment files
+.env
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# IDE/editor settings
+.vscode/
+.idea/

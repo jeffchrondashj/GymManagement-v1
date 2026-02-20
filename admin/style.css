@@ -1,0 +1,40 @@
+:root {
+    --primary-color: #FFBD59;
+    --matte-white: #F5F5F5;
+    --matte-black: #2D2D2D;
+}
+body {
+    background-color: var(--matte-white);
+    color: var(--matte-black);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.container {
+    margin-top: 30px;
+    max-width: 1200px;
+}
+.table {
+    background-color: #FFF;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(45, 45, 45, 0.1);
+}
+.profile-photo {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid var(--primary-color);
+}
+.btn {
+    transition: all 0.3s ease;
+}
+.badge.bg-success {
+    background-color: var(--primary-color) !important;
+    color: var(--matte-black);
+}
+.badge.bg-secondary {
+    background-color: var(--matte-black) !important;
+    color: var(--matte-white);
+}
+.message-container .alert {
+    margin-bottom: 20px;
+}
